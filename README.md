@@ -86,8 +86,7 @@ SDK's fake Gladys.
   [LM1LC3N7/gladys-ajax](https://github.com/LM1LC3N7/gladys-ajax) (same author,
   Apache-2.0).
 
-myStrom is a trademark of myStrom AG, used here only to name the compatible
-products.
+myStrom and its logo are trademarks of myStrom AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by myStrom AG.
 
 ## Releasing
 

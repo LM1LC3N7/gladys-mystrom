@@ -38,3 +38,5 @@ SOFTWARE.
 `src/publisher.js` (from gladys-ikea) and `src/channel.js` (adapted from
 gladys-ajax) come from integrations of the same author, under the Apache
 License 2.0 of this repository.
+
+myStrom and its logo are trademarks of myStrom AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by myStrom AG.

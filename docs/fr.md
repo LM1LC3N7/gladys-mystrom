@@ -97,3 +97,5 @@ Gladys. Si vous pensez qu'il a fuité, voyez « Dépannage ».
 - **Un appui ne fait rien** : vérifiez que l'adresse de Gladys est bien celle
   que les boutons joignent (pas une adresse VPN ni Gladys Plus), et
   réenregistrez les URL d'action après l'avoir changée.
+
+myStrom et son logo sont des marques de myStrom AG. Cette intégration est non officielle, sans lien avec myStrom AG ni approuvée par myStrom AG.

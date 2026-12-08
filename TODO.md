@@ -51,6 +51,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the header of https://mystrom.com/ (logo.svg); owner myStrom AG read in the imprint https://mystrom.com/imprint/ (no logo rule, only a general copyright clause).
 - Forum: no dedicated topic, no post from this module's work; one recap per
   wave in /t/10385, posted by the main session.
 - Reuse: python-mystrom (MIT) is Python, so its endpoints, type codes and

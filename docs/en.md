@@ -89,3 +89,5 @@ think it leaked, see "Troubleshooting".
 - **A button press does nothing**: check that the Gladys address is the one
   the buttons reach (not a VPN or Gladys Plus address), and set the action URLs
   again after changing it.
+
+myStrom and its logo are trademarks of myStrom AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by myStrom AG.
